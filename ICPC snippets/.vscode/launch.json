@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/ASUS/OneDrive/Desktop/CP/Prac",
-      "program": "c:/Users/ASUS/OneDrive/Desktop/CP/Prac/build/Debug/outDebug",
+      "cwd": "c:/Users/ASUS/OneDrive/Desktop/ACADS/CP/ICPC snippets",
+      "program": "c:/Users/ASUS/OneDrive/Desktop/ACADS/CP/ICPC snippets/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [

@@ -1,0 +1,25 @@
+# Ignore everything
+*
+
+# Allow folders
+!*/
+
+# ---- ROOT FILES ----
+!TEMPLATE.cpp
+!t.cpp
+!Ultimate DSA.xlsx
+!CP..pdf
+
+# ---- ADVANCED DS ----
+!Advanced Data Structures/
+!Advanced Data Structures/**/*.cpp
+!Advanced Data Structures/**/*.h
+
+# ---- MATH BOOKS ----
+!math/
+!math/**/*.pdf
+!math/**/*.epub
+!math/**/*.djvu
+
+# Always allow this
+!.gitignore
